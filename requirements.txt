@@ -1,0 +1,2 @@
+# PVP Scraper — pure Python 3 stdlib, no external dependencies
+# Python >= 3.9 required
